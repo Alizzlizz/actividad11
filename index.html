@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>BTS | Redes Oficiales</title>
+
+  
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;900&display=swap" rel="stylesheet">
+ 
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Nunito', sans-serif;
+      background: radial-gradient(circle at top left, #3a0ca3, #7209b7, #f72585);
+      background-size: 400% 400%;
+      animation: fondo 10s ease infinite;
+      color: white;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    @keyframes fondo {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    h1 {
+      font-size: 3rem;
+      margin-bottom: 50px;
+      text-shadow: 0 0 15px rgba(255, 255, 255, 0.8);
+      letter-spacing: 3px;
+    }
+
+    .botones {
+      display: flex;
+      flex-direction: column;
+      gap: 25px;
+      align-items: center;
+    }
+
+    .btn {
+      text-decoration: none;
+      color: white;
+      padding: 18px 60px;
+      border-radius: 50px;
+      font-size: 1.3rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 15px;
+      transition: all 0.4s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .btn i {
+      font-size: 1.7rem;
+    }
+
+    
+    .btn-1 {
+      background: linear-gradient(45deg, #f09433, #dc2743, #cc2366, #bc1888);
+      background-size: 300%;
+    }
+    .btn-1:hover {
+      background-position: right center;
+      transform: scale(1.1);
+      box-shadow: 0 0 25px rgba(220, 39, 99, 0.7);
+    }
+
+    
+    .btn-2 {
+      background: linear-gradient(90deg, #000000, #333333);
+      border: 2px solid #fff;
+    }
+    .btn-2:hover {
+      transform: scale(1.1);
+      box-shadow: 0 0 25px rgba(255, 255, 255, 0.7);
+    }
+
+    
+    .btn-3 {
+      background: linear-gradient(90deg, #ff0000, #b31217);
+      background-size: 200%;
+    }
+    .btn-3:hover {
+      background-position: right center;
+      transform: translateY(-5px);
+      box-shadow: 0 0 25px rgba(255, 0, 0, 0.7);
+    }
+
+    
+    .btn-4 {
+      background: linear-gradient(90deg, #00b4d8, #0077b6);
+    }
+    .btn-4:hover {
+      transform: scale(1.1);
+      box-shadow: 0 0 25px rgba(0, 180, 216, 0.7);
+    }
+
+    
+    .btn-5 {
+      background: linear-gradient(45deg, #010101, #25f4ee, #fe2c55);
+      background-size: 300%;
+    }
+    .btn-5:hover {
+      background-position: right center;
+      transform: scale(1.1);
+      box-shadow: 0 0 25px rgba(254, 44, 85, 0.7);
+    }
+
+    footer {
+      position: absolute;
+      bottom: 15px;
+      font-size: 0.9rem;
+      opacity: 0.8;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Redes Oficiales de BTS</h1>
+
+  <div class="botones">
+    <a href="https://www.instagram.com/bts.bighitofficial/" target="_blank" class="btn btn-1">
+      <i class="fa-brands fa-instagram"></i> Instagram
+    </a>
+
+    <a href="https://x.com/BTS_bighit" target="_blank" class="btn btn-2">
+      <i class="fa-brands fa-x-twitter"></i> X (Twitter)
+    </a>
+
+    <a href="https://www.youtube.com/@BTS" target="_blank" class="btn btn-3">
+      <i class="fa-brands fa-youtube"></i> YouTube
+    </a>
+
+    <a href="https://weverse.io/bts/feed" target="_blank" class="btn btn-4">
+      <i class="fa-solid fa-comments"></i> Weverse
+    </a>
+
+    <a href="https://www.tiktok.com/@bts_official_bighit" target="_blank" class="btn btn-5">
+      <i class="fa-brands fa-tiktok"></i> TikTok
+    </a>
+  </div>
+
+  <footer>© 2025 BigHit Music | Diseño fanmade inspirado en BTS </footer>
+</body>
+</html>
